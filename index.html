@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es" translate="no" class="notranslate">
+<head>
+<meta charset="utf-8">
+<!-- Vista previa para WhatsApp y otras apps (debe ir al inicio del head) -->
+<title>Aisa Andrea · Mis XV</title>
+<meta name="description" content="Una noche de tradición y alegría · Sábado 16 de enero de 2027, 8:00 p. m. · Hacienda Country Club, Cerro Azul">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aisa Andrea · Mis XV">
+<meta property="og:title" content="Aisa Andrea · Mis XV">
+<meta property="og:description" content="Una noche de tradición y alegría · Sábado 16 de enero de 2027, 8:00 p. m. · Hacienda Country Club, Cerro Azul">
+<meta property="og:url" content="https://jadeinkinvitacionesdigitales-source.github.io/xv-aisa-andrea/">
+<meta property="og:image" content="https://jadeinkinvitacionesdigitales-source.github.io/xv-aisa-andrea/img/vista-previa.jpg">
+<meta property="og:image:secure_url" content="https://jadeinkinvitacionesdigitales-source.github.io/xv-aisa-andrea/img/vista-previa.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mis XV años de Aisa Andrea en pollera panameña, sábado 16 de enero de 2027">
+<meta property="og:locale" content="es_PA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Aisa Andrea · Mis XV">
+<meta name="twitter:description" content="Sábado 16 de enero de 2027, 8:00 p. m. · Hacienda Country Club, Cerro Azul">
+<meta name="twitter:image" content="https://jadeinkinvitacionesdigitales-source.github.io/xv-aisa-andrea/img/vista-previa.jpg">
+<link rel="canonical" href="https://jadeinkinvitacionesdigitales-source.github.io/xv-aisa-andrea/">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="google" content="notranslate">
+<meta name="theme-color" content="#c4161c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Great+Vibes&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css?v=12">
+</head>
+<body class="cerrado">
+
+<canvas id="petalos" aria-hidden="true"></canvas>
+
+<div id="sobre" role="dialog" aria-label="Abrir invitación">
+  <div class="sobre-marco">
+    <div class="sobre-texto">
+      <img class="sobre-arte" src="img/guacamaya.webp" alt="" width="682" height="751">
+      <p class="caps">Mis XV años</p>
+      <p class="nombre">Aisa<br>Andrea</p>
+      <p class="caps">16 · 01 · 2027</p>
+      <button class="boton" id="abrir" type="button">Abrir invitación</button>
+    </div>
+  </div>
+</div>
+
+<main class="pagina">
+
+  <header class="pantalla entera hero">
+    <img class="foto-entera" src="fotos/principal.jpg" alt="Aisa Andrea luciendo su pollera panameña" width="1100" height="1467">
+    <div class="hero-nombre">
+      <p class="caps">Mis XV años</p>
+      <h1>Aisa Andrea</h1>
+    </div>
+  </header>
+
+  <section class="sec ver">
+    <i class="lado izq" aria-hidden="true"></i><i class="lado der" aria-hidden="true"></i>
+    <img class="centro medallon" src="img/abanico.webp" alt="">
+    <p class="frase">“Una noche de tradición y alegría al mejor estilo típico”</p>
+  </section>
+
+  <section class="sec ver" id="pase" hidden>
+    <i class="lado izq" aria-hidden="true"></i><i class="lado der" aria-hidden="true"></i>
+    <p class="caps">Pase especial para</p>
+    <h2 id="pase-nombre">Nuestro invitado</h2>
+    <p class="pase-numero" id="pase-num"></p>
+    <p id="pase-texto"></p>
+  </section>
+
+  <section class="sec ver">
+    <i class="lado izq" aria-hidden="true"></i><i class="lado der" aria-hidden="true"></i>
+    <p class="invita">Con mucha alegría les invito a compartir la celebración de mis quince años</p>
+    <p class="script">¡Les espero!</p>
+    <p class="caps">Con el cariño de</p>
+    <p class="anfitrion">Itza Ureña</p>
+  </section>
+
+  <section class="sec ver fecha">
+    <i class="lado izq" aria-hidden="true"></i><i class="lado der" aria-hidden="true"></i>
+    <h2>Guarda la fecha</h2>
+    <p class="pista" id="raspa-pista">Raspa con el dedo para descubrirla</p>
+    <div class="raspa">
+      <div class="fecha-bloque">
+        <span>Sábado</span>
+        <div><b>16</b><i>Enero</i></div>
+        <span>8:00 p. m.</span>
+      </div>
+      <p class="anio">2027</p>
+      <canvas id="raspa" aria-hidden="true"></canvas>
+    </div>
+    <button class="enlace" id="revelar" type="button">Ver la fecha sin raspar</button>
+    <p class="caps">Faltan</p>
+    <div class="cuenta" id="cuenta" data-fecha="2027-01-16T20:00:00-05:00">
+      <div><b data-u="d">0</b><small>Días</small></div>
+      <div><b data-u="h">0</b><small>Horas</small></div>
+      <div><b data-u="m">0</b><small>Min</small></div>
+      <div><b data-u="s">0</b><small>Seg</small></div>
+    </div>
+    <a class="boton" id="calendario" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Mis+XV+de+Aisa+Andrea&amp;dates=20270116T200000/20270116T235900&amp;ctz=America/Panama&amp;location=Hacienda+Country+Club+Casa+Club%2C+Cerro+Azul%2C+Panam%C3%A1">Agregar a mi calendario</a>
+  </section>
+
+  <section class="sec ver" id="ubicacion">
+    <i class="lado izq" aria-hidden="true"></i><i class="lado der" aria-hidden="true"></i>
+    
+    <h2>Ubicación del evento</h2>
+    <p class="destacado">Hacienda Country Club<br>Casa Club</p>
+    <p>Cerro Azul, Panamá</p>
+    <a class="boton" href="https://www.google.com/maps/search/?api=1&amp;query=Hacienda+Country+Club+Casa+Club+Cerro+Azul+Panam%C3%A1" target="_blank" rel="noopener">Ver ubicación</a>
+  </section>
+
+  <figure class="pantalla entera pollera ver">
+    <img class="foto-entera" src="fotos/pollera.jpg" alt="Aisa Andrea abriendo el vuelo de su pollera" loading="lazy" width="1100" height="1649">
+  </figure>
+
+  <section class="sec acuarela ver">
+    <i class="lado izq" aria-hidden="true"></i><i class="lado der" aria-hidden="true"></i>
+    <h2>Dress code</h2>
+    <p class="script">Típico panameño</p>
+    <p>Ven con tus mejores galas típicas y celebremos nuestras tradiciones.</p>
+    <img class="centro grande-arte" src="img/guacamaya.webp" alt="Guacamaya, tambor, diablico sucio y flores tropicales" loading="lazy" width="682" height="751">
+  </section>
+
+  <section class="sec ver" id="tambor">
+    <i class="lado izq" aria-hidden="true"></i><i class="lado der" aria-hidden="true"></i>
+    <h2>¡Que suene el tambor!</h2>
+    <p>El tambor repica al ritmo de mi canción. ¡Tócalo y acompáñalo!</p>
+    <button class="tambor" id="golpe" type="button" aria-label="Tocar el tambor"><img src="img/tambores.webp" alt="" loading="lazy"></button>
+    <p class="pista" id="toques" role="status">Dale 8 toques y mira lo que pasa</p>
+    <button class="boton" id="ritmo" type="button">Poner la música</button>
+  </section>
+
+  <section class="sec ver" id="playlist">
+    <i class="lado izq" aria-hidden="true"></i><i class="lado der" aria-hidden="true"></i>
+    <h2>Mi playlist</h2>
+    <p>¿Qué canción no puede faltar en mi noche?</p>
+    <form id="form-cancion" novalidate>
+      <label for="cancion">Canción y artista</label>
+      <input id="cancion" type="text" maxlength="150">
+      <p class="error" id="cancion-error" role="alert" hidden></p>
+      <button class="boton" type="submit">Sugerir canción</button>
+    </form>
+  </section>
+
+  <section class="sec ver" id="mensaje-quince">
+    <i class="lado izq" aria-hidden="true"></i><i class="lado der" aria-hidden="true"></i>
+    <h2>Mensaje para la quinceañera</h2>
+    <p>Déjame tus buenos deseos, los guardaré con mucho cariño.</p>
+    <form id="form-mensaje" novalidate>
+      <label for="de">Tu nombre</label>
+      <input id="de" type="text" maxlength="100" autocomplete="name">
+      <label for="texto">Tu mensaje</label>
+      <textarea id="texto" rows="4" maxlength="500"></textarea>
+      <p class="error" id="mensaje-error" role="alert" hidden></p>
+      <button class="boton" type="submit">Enviar mensaje</button>
+    </form>
+  </section>
+
+  <section class="sec ver" id="galeria">
+    <i class="lado izq" aria-hidden="true"></i><i class="lado der" aria-hidden="true"></i>
+    <h2>Mi galería</h2>
+    <p>Me encantaría ver mis XV a través de tus ojos. ¡Sube tus mejores fotos!</p>
+    <a class="boton" id="btnDrive" target="_blank" rel="noopener" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V5M7 10l5-5 5 5M5 20h14"/></svg>
+      Subir mis fotos
+    </a>
+    <a class="qr" id="qrDrive" target="_blank" rel="noopener" hidden><img src="" alt="Código QR para subir tus fotos"><span>Escanea el código</span></a>
+    <p class="pronto" id="drivePronto">Muy pronto podrás subirlas aquí.</p>
+  </section>
+
+  <figure class="pantalla ver">
+    <img src="fotos/abanico-pollera.jpg" alt="Aisa Andrea con sus joyas y tembleques frente al bordado de su pollera" loading="lazy" width="1100" height="1649">
+  </figure>
+
+  <section class="sec acuarela ver" id="confirmar">
+    <i class="lado izq" aria-hidden="true"></i><i class="lado der" aria-hidden="true"></i>
+    <h2>Confirma tu asistencia</h2>
+    <form id="rsvp" novalidate>
+      <label for="nombre">Nombre y apellido</label>
+      <input id="nombre" type="text" maxlength="100" autocomplete="name">
+      <fieldset class="asiste">
+        <legend>¿Podrás asistir?</legend>
+        <label><input type="radio" name="va" value="si"> Sí, asistiré</label>
+        <label><input type="radio" name="va" value="no"> No podré</label>
+      </fieldset>
+      <div id="caja-puestos">
+        <label for="puestos">Cantidad de puestos</label>
+        <input id="puestos" type="number" min="1" max="10" value="1" inputmode="numeric">
+      </div>
+      <p class="error" id="error" role="alert" hidden></p>
+      <button class="boton" type="submit">Confirmar</button>
+    </form>
+    <a class="boton sec-boton" href="https://wa.me/50768103946?text=Hola%2C%20tengo%20una%20consulta%20sobre%20los%20XV%20de%20Aisa%20Andrea" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+  </section>
+
+  <figure class="pantalla ver">
+    <img class="sonrisa" src="fotos/sonrisa.jpg" alt="Aisa Andrea sonriendo en pollera" loading="lazy" width="1000" height="1499">
+  </figure>
+
+  <footer class="ver">
+    <i class="lado izq" aria-hidden="true"></i><i class="lado der" aria-hidden="true"></i>
+    <p class="script">Gracias por ser parte de mi historia</p>
+    <p class="firma">Aisa Andrea</p>
+    <img class="conjunto" src="img/conjunto.webp" alt="Papos, mejorana, tambores y sombrero pintao" loading="lazy" width="820" height="1610">
+  </footer>
+</main>
+
+<audio id="cancion-fondo" src="musica/alla-en-el-campo.mp3" loop preload="auto"></audio>
+<button id="musica" type="button" aria-label="Poner la música" aria-pressed="false">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>
+</button>
+
+<script src="config.js?v=2"></script>
+<script src="golpes.js?v=1"></script>
+<script src="app.js?v=8"></script>
+</body>
+</html>
