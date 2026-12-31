@@ -35,8 +35,13 @@ h2{font-family:var(--titulo);font-size:24px;line-height:1.2;color:var(--rojo);ma
 .pantalla.pollera{background:#ebe4e1}
 .pantalla.pollera>.foto-entera{bottom:6%}
 .sonrisa{object-position:50% 30%}
-.pantalla.hero{-webkit-mask-image:linear-gradient(#000 91%,transparent),linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(#000 91%,transparent),linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
-.hero-nombre{position:relative;z-index:3;padding-top:11vh}
+/* Portada: la foto sube hasta arriba y el nombre queda debajo, sobre el difuminado */
+.pantalla.hero{height:auto;min-height:0;background:var(--blanco);-webkit-mask-image:none;mask-image:none}
+.pantalla.hero>.foto-entera{position:relative;display:block;bottom:auto;margin-top:-19%;
+  -webkit-mask-image:linear-gradient(#000 66%,transparent 95%),linear-gradient(90deg,transparent 7%,#000 14%,#000 89%,transparent 96%);-webkit-mask-composite:source-in;
+  mask-image:linear-gradient(#000 66%,transparent 95%),linear-gradient(90deg,transparent 7%,#000 14%,#000 89%,transparent 96%);mask-composite:intersect}
+.hero-nombre{position:relative;z-index:3;margin-top:-58px;padding-bottom:6px}
+.hero-nombre .caps{font-size:15px;text-shadow:0 0 8px #fff,0 0 4px #fff,0 0 2px #fff}
 
 /* Guirnaldas continuas en los dos bordes: flores hacia afuera (recortadas), hojas hacia adentro */
 .lado{position:absolute;top:0;bottom:0;width:96px;background:url(img/guirnalda.webp) repeat-y left top;background-size:96px auto;pointer-events:none;z-index:1}
